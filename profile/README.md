@@ -14,7 +14,7 @@ Kubeli conçoit des logiciels et des applications (SaaS, mobile, web), conseille
 | Projet | Description |
 |---|---|
 | [Kubeport](https://github.com/kubeli-lab/Kubeport) | Port-forwards Kubernetes depuis la barre de menus macOS. Suit les pods derrière un Service pendant les déploiements et coupe les redirections inutilisées. |
-| [homebrew-tap](https://github.com/kubeli-lab/homebrew-tap) | Installer nos applications avec Homebrew : `brew tap kubeli-lab/tap` |
+| [homebrew-tap](https://github.com/kubeli-lab/homebrew-tap) | Installer nos applications avec Homebrew, par exemple : `brew install --cask kubeli-lab/tap/kubeport` |
 
 ### Contact
 
