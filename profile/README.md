@@ -16,6 +16,12 @@ Kubeli conçoit des logiciels et des applications (SaaS, mobile, web), conseille
 | [TunnelBar](https://github.com/kubeli-lab/tunnelbar) | Cloudflare Tunnels et port-forwards Kubernetes depuis la barre de menus macOS. Publie un service d'un Mac ou d'un cluster sur un nom d'hôte public, et suit les pods derrière un Service pendant les déploiements. |
 | [homebrew-tap](https://github.com/kubeli-lab/homebrew-tap) | Installer nos applications avec Homebrew, par exemple : `brew install --cask kubeli-lab/tap/tunnelbar` |
 
+### Soutenir
+
+Ces projets sont libres et gratuits. Si l'un d'eux vous sert, vous pouvez soutenir son développement.
+
+[![Buy Me a Coffee](https://img.shields.io/badge/Buy%20me%20a%20coffee-FFDD00?logo=buymeacoffee&logoColor=black)](https://www.buymeacoffee.com/lideke)
+
 ### Contact
 
 contact@kubeli.fr
