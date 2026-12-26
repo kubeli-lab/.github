@@ -5,21 +5,23 @@
   </picture>
 </p>
 
-<p align="center"><b>Data, IA et logiciels, à Paris.</b></p>
+<p align="center"><b>Data, AI and software, in Paris.</b></p>
 
-Kubeli conçoit des logiciels et des applications (SaaS, mobile, web), conseille en data et en IA, et crée des contenus pour apprendre.
+<p align="center">English · <a href="README.fr.md">Français</a></p>
 
-### Projets ouverts
+Kubeli builds software and applications (SaaS, mobile, web), advises on data and AI, and creates content for learning.
 
-| Projet | Description |
+### Open projects
+
+| Project | Description |
 |---|---|
-| [TunnelBar](https://github.com/kubeli-lab/tunnelbar) | Cloudflare Tunnels et port-forwards Kubernetes depuis la barre de menus macOS. Publie un service d'un Mac ou d'un cluster sur un nom d'hôte public, et suit les pods derrière un Service pendant les déploiements. Une question, une idée : les [Discussions](https://github.com/kubeli-lab/tunnelbar/discussions) sont ouvertes. |
-| [Kubeport](https://github.com/kubeli-lab/Kubeport) | Port-forwards Kubernetes depuis la barre de menus macOS. Suit les pods derrière un Service pendant les déploiements et coupe les forwards inactifs. Apple silicon et Intel. Une question, une idée : les [Discussions](https://github.com/kubeli-lab/Kubeport/discussions) sont ouvertes. |
-| [homebrew-tap](https://github.com/kubeli-lab/homebrew-tap) | Installer nos applications avec Homebrew, par exemple : `brew install --cask kubeli-lab/tap/tunnelbar` |
+| [TunnelBar](https://github.com/kubeli-lab/tunnelbar) | Cloudflare Tunnels and Kubernetes port-forwards from the macOS menu bar. Publish a service from a Mac or a cluster on a public hostname, and follow the pods behind a Service through rollouts. Got a question or an idea? [Discussions](https://github.com/kubeli-lab/tunnelbar/discussions) are open. |
+| [Kubeport](https://github.com/kubeli-lab/Kubeport) | Kubernetes port-forwards from the macOS menu bar. Follows the pods behind a Service through rollouts and turns idle forwards off. Apple silicon and Intel. Got a question or an idea? [Discussions](https://github.com/kubeli-lab/Kubeport/discussions) are open. |
+| [homebrew-tap](https://github.com/kubeli-lab/homebrew-tap) | Install our apps with Homebrew, for example: `brew install --cask kubeli-lab/tap/tunnelbar` |
 
-### Soutenir
+### Support
 
-Ces projets sont libres et gratuits. Si l'un d'eux vous sert, vous pouvez soutenir son développement.
+These projects are free and open. If one of them is useful to you, you can support its development.
 
 [![Buy Me a Coffee](https://img.shields.io/badge/Buy%20me%20a%20coffee-FFDD00?logo=buymeacoffee&logoColor=black)](https://www.buymeacoffee.com/lideke)
 
